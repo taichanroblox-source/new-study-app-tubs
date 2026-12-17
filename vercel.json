@@ -1,1 +1,9 @@
+{
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "https://saikyo.taichan-roblox.workers.dev/$1"
+    }
+  ]
+}
 
